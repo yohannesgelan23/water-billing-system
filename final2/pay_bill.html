@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Pay Bill</title>
+<style>
+  body { font-family: Arial, sans-serif; background:#e0f7fa; color:#004d40; padding: 20px; max-width:450px; margin:auto; }
+  form { background:white; padding:20px; border-radius:10px; box-shadow: 0 3px 10px rgba(0,0,0,0.2);}
+  input, select, button { width: 100%; padding: 8px; margin-bottom: 1rem; border-radius: 6px; border: 1px solid #00796b; }
+  button { background:#004d40; color:white; border:none; cursor:pointer; font-weight:600; }
+  button:hover { background:#00796b; }
+</style>
+</head>
+<body>
+
+<h2>Pay Water Bill</h2>
+<form action="process-payment1.php" method="POST">
+    <label>Bill ID</label>
+    <input type="text" name="bill_id" required placeholder="Enter your bill ID" />
+
+    <label>Amount (ETB)</label>
+    <input type="number" name="amount" required step="0.01" placeholder="Enter payment amount" />
+
+    <label>Payment Method</label>
+    <select name="payment_method" required>
+        <option value="">Select Method</option>
+        <option value="Credit Card">Credit Card</option>
+        <option value="Mobile Money">Mobile Money</option>
+        <option value="Bank Transfer">Bank Transfer</option>
+    </select>
+
+    <button type="submit">Pay Now</button>
+</form>
+
+</body>
+</html>
